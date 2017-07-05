@@ -2,7 +2,7 @@
 点击左上角文件——备份钱包——自定义文件名，并将该.dat文件存储在安全位置
 # 二 恢复钱包备份文件
 ## 1 找到钱包根目录
-* 钱包本目录位置：C:\Users\Administrator\AppData\Roaming\HealthCareChain 文件夹
+* 钱包文件存储根目录位置：C:\Users\Administrator\AppData\Roaming\HealthCareChain 文件夹
 * administrator文件夹可能为其他用户自设的系统名
 ## 2 找到wallet.dat文件
 该文件即为您当前hcc钱包的私钥文件
