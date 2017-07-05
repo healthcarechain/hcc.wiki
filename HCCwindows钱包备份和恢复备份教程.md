@@ -7,7 +7,8 @@
 ## 2 找到wallet.dat文件
 该文件即为您当前hcc钱包的私钥文件
 ## 3 恢复备份
-如需恢复之前备份的钱包文件，请将之前备份的.dat文件重命名为wallet.dat，并覆盖掉HealthCareChain文件夹里的wallet.dat文件，重新打开hcc钱包，恢复完成。
+* 如需恢复之前备份的钱包文件，请将之前备份的.dat文件重命名为wallet.dat，并覆盖掉HealthCareChain文件夹里的wallet.dat文件，重新打开hcc钱包，恢复完成。
+* 注意，这一操作会使您删除掉现有的wallet钱包，如有需要请同样妥善备份该钱包。
 # 三 常见问题
 ## 1 找不到healthcarechain文件夹
 一般\AppData\Roaming\文件夹在系统中为隐藏文件夹，如需找到这个文件夹，需打开文件夹隐藏，[点我查看如何显示隐藏文件夹](https://jingyan.baidu.com/article/acf728fd2853fef8e410a37f.html)
