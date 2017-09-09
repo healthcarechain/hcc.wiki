@@ -1,5 +1,5 @@
 # 友情提示：新手用户存在误用钱包导致私钥和HCC余额丢失的极大风险，如不会使用钱包，请等待交易所开放后直接提币到交易所！
-钱包下载地址：https://hcc.top/article/download.html
+钱包下载地址：https://hcc.top/index.php?s=/Home/Index/download
 # 一 在HCC钱包创建备份文件
 点击左上角文件——备份钱包——自定义文件名，并将该.dat文件存储在安全位置
 # 二 恢复钱包备份文件
